@@ -1,4 +1,4 @@
-# Glow Beauty Landing Page
+# Landingwebpage
 
 This is a simple frontend landing page created as part of my practice in HTML and CSS.
 
